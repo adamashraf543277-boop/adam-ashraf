@@ -86,6 +86,12 @@
     .project-visual { height: 220px; display: grid; place-items: center; position: relative; overflow: hidden; }
     .visual-faseeh { background: linear-gradient(135deg,#e8f6f2,#d8f0e9); }
     .visual-madar { background: linear-gradient(135deg,#eeeaff,#dfe5ff); }
+    .visual-khaznet { background: linear-gradient(135deg,#e4f4ff,#d9e8ff); }
+    .visual-dashmedica { background: linear-gradient(135deg,#e2f8ef,#d5f0e6); }
+    .visual-khaznet .mock-title { background: #2878c7; }
+    .visual-khaznet .mock-blocks span { background: #d7eaff; }
+    .visual-dashmedica .mock-title { background: #239b79; }
+    .visual-dashmedica .mock-blocks span { background: #d7f1e5; }
     .mock-window { width: 74%; height: 145px; background: rgba(255,255,255,.92); border: 1px solid rgba(255,255,255,.8); border-radius: 15px; box-shadow: 0 18px 40px rgba(44,65,90,.12); padding: 13px; transform: rotate(-3deg); }
     .visual-madar .mock-window { transform: rotate(3deg); }
     .mock-dots { display: flex; gap: 4px; margin-bottom: 14px; }
@@ -154,146 +160,6 @@
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
       .reveal { opacity: 1; transform: none; }
     }
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-  margin-top: 30px;
-}
-
-.contact-card {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 20px;
-  background: white;
-  border: 1px solid #e8eaf2;
-  border-radius: 18px;
-  text-decoration: none;
-  color: #20243a;
-  transition: 0.3s ease;
-}
-
-.contact-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 30px rgba(40,50,100,0.1);
-  border-color: #b9c5ff;
-}
-
-.contact-icon {
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  border-radius: 13px;
-  background: #eef0ff;
-  color: #6256cf;
-  font-weight: bold;
-  font-size: 18px;
-}
-
-.contact-card strong {
-  display: block;
-  font-size: 15px;
-}
-
-.contact-card small {
-  display: block;
-  color: #888da0;
-  margin-top: 4px;
-}
-
-.coming-soon {
-  background: #fafbff;
-  cursor: default;
-}
-
-@media (max-width: 800px) {
-  .contact-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 480px) {
-  .contact-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 25px;
-}
-
-.project-card {
-  background: white;
-  border: 1px solid #e8eaf2;
-  border-radius: 22px;
-  overflow: hidden;
-  transition: .3s ease;
-}
-
-.project-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 15px 35px rgba(40,50,100,.1);
-}
-
-.project-card > img {
-  width: 100%;
-  display: block;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-}
-
-.project-content {
-  padding: 25px;
-}
-
-.project-content h3 {
-  margin: 12px 0;
-}
-
-.project-content p {
-  color: #777f94;
-  line-height: 1.7;
-}
-
-.project-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 18px 0;
-}
-
-.project-tags span {
-  background: #f0f1ff;
-  color: #6256cf;
-  padding: 7px 11px;
-  border-radius: 8px;
-  font-size: 12px;
-}
-
-.project-status {
-  font-size: 11px;
-  font-weight: 800;
-  color: #6256cf;
-  letter-spacing: 1px;
-}
-
-.coming-soon-label {
-  color: #8b83c9;
-  font-weight: 700;
-}
-
-@media(max-width:700px) {
-  .projects-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
   </style>
 </head>
 <body>
@@ -374,126 +240,66 @@
       <div class="section-head reveal">
         <p class="section-kicker">Selected work</p>
         <h2>Ideas turned into<br>real projects.</h2>
-        <p class="section-intro">A couple of projects I'm working on. More experiments and creations coming soon.</p>
+        <p class="section-intro">A selection of digital projects I've been designing, building, and bringing to life.</p>
       </div>
-    
-<section class="container" id="projects">
-  <div class="section-head reveal">
-    <p class="section-kicker">MY WORK</p>
-    <h2>Featured Projects.</h2>
-    <p class="section-intro">
-      Things I've created and things I'm currently building.
-    </p>
-  </div>
-
-  <div class="projects-grid">
-
-    <div class="project-card reveal">
-      <img src="https://placehold.co/900x550/eceeff/6555c8?text=Faseeh+AI"
-           alt="Faseeh AI project preview">
-
-      <div class="project-content">
-        <span class="project-status">LIVE PROJECT</span>
-        <h3>Faseeh AI</h3>
-        <p>
-          An AI-powered Arabic learning platform with
-          interactive lessons, grammar exercises,
-          educational games and student progress tracking.
-        </p>
-        <div class="project-tags">
-          <span>HTML</span><span>CSS</span>
-          <span>JavaScript</span><span>Supabase</span>
-        </div>
-        <a href="https://faseh-ai-learning-platform.vercel.app/faseeh_ai_educational_platform.html"
-           target="_blank" rel="noopener noreferrer">
-          Explore Project ↗
-        </a>
-      </div>
-    </div>
-
-    <div class="project-card reveal">
-      <img src="https://placehold.co/900x550/f0f4ff/6378b9?text=Madar"
-           alt="Madar project preview">
-
-      <div class="project-content">
-        <span class="project-status">COMING SOON</span>
-        <h3>Madar</h3>
-        <p>
-          A new digital project currently under development.
-          Stay tuned for its launch!
-        </p>
-        <div class="project-tags">
-          <span>In Development</span>
-        </div>
-        <span class="coming-soon-label">Coming Soon ✨</span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-visual visual-faseeh" aria-hidden="true">
+            <div class="mock-window"><div class="mock-dots"><i></i><i></i><i></i></div><div class="mock-title"></div><div class="mock-line"></div><div class="mock-line" style="width:65%"></div><div class="mock-blocks"><span></span><span></span><span></span></div></div>
+          </div>
+          <div class="project-content">
+            <div class="project-top"><h3>Faseeh AI</h3><span class="project-number">01 / EDUCATION</span></div>
+            <p>An Arabic learning platform designed to make studying more interactive with lessons, activities, and AI-powered learning support.</p>
+            <div class="tags"><span class="tag">Education</span><span class="tag">AI</span><span class="tag">Web design</span></div>
+            <a class="project-link" href="#contact">Project details coming soon ↗</a>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-madar" aria-hidden="true">
+            <div class="mock-window"><div class="mock-dots"><i></i><i></i><i></i></div><div class="mock-title" style="background:#8171d7"></div><div class="mock-line"></div><div class="mock-line" style="width:72%"></div><div class="mock-blocks"><span></span><span></span><span></span></div></div>
+          </div>
+          <div class="project-content">
+            <div class="project-top"><h3>Madar</h3><span class="project-number">02 / IN PROGRESS</span></div>
+            <p>A creative project currently in development. I'm exploring the idea and shaping it into something useful and engaging.</p>
+            <div class="tags"><span class="tag">In progress</span><span class="tag">Creative project</span></div>
+            <a class="project-link" href="#contact">More updates soon ↗</a>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-khaznet" aria-hidden="true">
+            <div class="mock-window"><div class="mock-dots"><i></i><i></i><i></i></div><div class="mock-title"></div><div class="mock-line"></div><div class="mock-line" style="width:68%"></div><div class="mock-blocks"><span></span><span></span><span></span></div></div>
+          </div>
+          <div class="project-content">
+            <div class="project-top"><h3>Khaznet El Kora</h3><span class="project-number">03 / LIVE</span></div>
+            <p>A football-card collection platform where collectors can organize their cards, share collections with friends, and explore card listings and trading opportunities.</p>
+            <div class="tags"><span class="tag">Football</span><span class="tag">Collectibles</span><span class="tag">Community</span></div>
+            <a class="project-link" href="https://khaznetelkora.vercel.app/" target="_blank" rel="noopener noreferrer">Visit project ↗</a>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-dashmedica" aria-hidden="true">
+            <div class="mock-window"><div class="mock-dots"><i></i><i></i><i></i></div><div class="mock-title"></div><div class="mock-line"></div><div class="mock-line" style="width:74%"></div><div class="mock-blocks"><span></span><span></span><span></span></div></div>
+          </div>
+          <div class="project-content">
+            <div class="project-top"><h3>Dashmedica</h3><span class="project-number">04 / LIVE</span></div>
+            <p>A healthcare web platform designed to streamline clinic workflows, including appointment handling, patient requests, and dedicated management tools for the team.</p>
+            <div class="tags"><span class="tag">Healthcare</span><span class="tag">Dashboard</span><span class="tag">Web app</span></div>
+            <a class="project-link" href="https://dashmedica.vercel.app/" target="_blank" rel="noopener noreferrer">Visit project ↗</a>
+          </div>
         </article>
       </div>
     </section>
 
-   
-<section class="container contact-section" id="contact">
-
-  <div class="section-head reveal">
-    <p class="section-kicker">FIND ME ONLINE</p>
-    <h2>Let's connect.</h2>
-    <p class="section-intro">
-      Want to say hello or see what I'm building?
-      Find me across the internet.
-    </p>
-  </div>
-
-  <div class="contact-grid">
-
-    <a class="contact-card" href="https://www.facebook.com/adamff330" target="_blank">
-      <span class="contact-icon">f</span>
-      <span><strong>Facebook</strong><small>Follow my updates ↗</small></span>
-    </a>
-
-    <a class="contact-card" href="https://www.tiktok.com/@adamelazoomy?lang=en" target="_blank">
-      <span class="contact-icon">♪</span>
-      <span><strong>TikTok</strong><small>Watch my videos ↗</small></span>
-    </a>
-
-    <a class="contact-card" href="mailto:adamashraf543277@gmail.com">
-      <span class="contact-icon">✉</span>
-      <span><strong>Email</strong><small>Send me a message ↗</small></span>
-    </a>
-
-    <a class="contact-card" href="https://github.com/adamashraf543277-boop" target="_blank">
-      <span class="contact-icon">GH</span>
-      <span><strong>GitHub</strong><small>Explore my code ↗</small></span>
-    </a>
-
-    <a class="contact-card" href="https://www.linkedin.com/in/adam-ashraf-6196a9433/" target="_blank">
-      <span class="contact-icon">in</span>
-      <span><strong>LinkedIn</strong><small>Connect with me ↗</small></span>
-    </a>
-
-    
-<a class="contact-card" href="https://adam-ashraf.vercel.app/"
-   target="_blank" rel="noopener noreferrer">
-  <span class="contact-icon">↗</span>
-  <span>
-    <strong>Website</strong>
-    <small>Visit my portfolio ↗</small>
-  </span>
-</a>
-
-
-    <a class="contact-card" href="https://www.instagram.com/adam.elazommy/" target="_blank">
-      <span class="contact-icon">◎</span>
-      <span><strong>Instagram</strong><small>Follow along ↗</small></span>
-    </a>
-
-  </div>
-</section>
-
+    <section class="container contact-section" id="contact">
+      <div class="contact-box reveal">
+        <div>
+          <p class="section-kicker" style="color:#aebaff">Have an idea?</p>
+          <h2>Let's make something great.</h2>
+          <p>I'm always excited to learn, collaborate, and explore new ideas.</p>
+        </div>
+        <a class="button-primary" href="mailto:YOUR_EMAIL@example.com">Say hello ↗</a>
+      </div>
+    </section>
   </main>
 
   <footer>
