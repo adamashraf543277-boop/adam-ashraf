@@ -117,6 +117,11 @@
     .contact-box p { color: #b9c2d3; margin-top: 12px; position: relative; z-index: 1; }
     .contact-box .button-primary { background: white; color: var(--ink); white-space: nowrap; position: relative; z-index: 1; }
     .contact-box .button-primary:hover { background: #e8edff; }
+    .social-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; position: relative; z-index: 2; }
+    .social-btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 11px 17px; border: 1px solid rgba(255,255,255,.18); border-radius: 999px; color: #eef2ff; background: rgba(255,255,255,.07); font-weight: 700; font-size: .88rem; transition: .2s ease; }
+    .social-btn:hover { background: rgba(255,255,255,.16); border-color: rgba(255,255,255,.35); transform: translateY(-2px); }
+    .social-btn .social-icon { width: 22px; height: 22px; display: inline-grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.14); font-size: .75rem; }
+    @media (max-width: 600px) { .social-links { justify-content: center; } }
     footer { padding: 30px 0; color: #8b95a7; font-size: .85rem; }
     .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 15px; border-top: 1px solid var(--line); padding-top: 23px; }
     .footer-name { color: var(--ink); font-weight: 800; }
@@ -296,6 +301,12 @@
           <p class="section-kicker" style="color:#aebaff">Have an idea?</p>
           <h2>Let's make something great.</h2>
           <p>I'm always excited to learn, collaborate, and explore new ideas.</p>
+          <div class="social-links" aria-label="Social media and contact links">
+            <a class="social-btn" href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer"><span class="social-icon">GH</span> GitHub ↗</a>
+            <a class="social-btn" href="https://www.instagram.com/YOUR_USERNAME/" target="_blank" rel="noopener noreferrer"><span class="social-icon">IG</span> Instagram ↗</a>
+            <a class="social-btn" href="https://www.linkedin.com/in/YOUR_USERNAME/" target="_blank" rel="noopener noreferrer"><span class="social-icon">in</span> LinkedIn ↗</a>
+            <a class="social-btn" href="https://YOUR_WEBSITE_URL" target="_blank" rel="noopener noreferrer"><span class="social-icon">↗</span> Website</a>
+          </div>
         </div>
         <a class="button-primary" href="mailto:YOUR_EMAIL@example.com">Say hello ↗</a>
       </div>
