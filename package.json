@@ -1,0 +1,24 @@
+{
+  "name": "adam-ashraf-portfolio",
+  "version": "1.0.0",
+  "description": "Adam Ashraf's personal portfolio website with Vercel Web Analytics",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adamashraf543277-boop/adam-ashraf.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/adamashraf543277-boop/adam-ashraf/issues"
+  },
+  "homepage": "https://github.com/adamashraf543277-boop/adam-ashraf#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
